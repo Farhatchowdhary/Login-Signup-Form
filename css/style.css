@@ -1,0 +1,337 @@
+* {
+    margin: 0%;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical */
+    margin: 0;
+}
+
+.form__container {
+    width: 25%;
+    height: 70%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 2px 8px 15px rgb(40 27 27 / 30%);
+}
+
+/* SIGN IN MAKE IT FLEX LATER */
+.sign-in-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 65px;
+}
+
+.form__buttons {
+    margin-bottom: 49px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-username {
+    color: white;
+}
+
+.sign-in__button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.sign-in__button:hover {
+    color: wheat;
+    text-decoration: underline;
+    opacity: 0.5;
+}
+
+.sign-up__button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.sign-up__button:hover {
+    color: wheat;
+    text-decoration: underline;
+    opacity: 0.5;
+}
+
+.label-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: wheat;
+    margin-left: 20px;
+    font-size: 15px;
+    font-family: sans-serif;
+    line-height: 30px;
+
+}
+
+.label__input {
+    width: 315px;
+    height: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+
+}
+
+/* .label-inputs {
+    color: wheat;
+    font-size: 13px;
+   
+} */
+
+.label__input-password {
+    width: 315px;
+    height: 30px;
+    border-radius: 6px;
+    margin-left: 10px;
+}
+
+.sign__in__button {
+    border: 2px solid blue;
+    margin-top: 70px;
+    background-color: rgb(50, 50, 228);
+    border-radius: 8px;
+    width: 315px;
+    height: 30px;
+    margin-left: 22px;
+}
+
+.sign__in__button:hover {
+    background-color: gold;
+    opacity: 0.5;
+}
+
+.form__password {
+    color: wheat;
+    font-size: 10px;
+    margin-top: 70px;
+    margin-left: 135px;
+    margin-left: 95px;
+
+}
+
+.form__password :hover {
+    color: white;
+    opacity: 0.7;
+}
+
+/* SIGN UP FORM */
+
+.form__btns {
+    margin-bottom: 49px;
+}
+
+.sign-in__btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+.sign-in__btn:hover {
+    color: wheat;
+    text-decoration: underline;
+    opacity: 0.5;
+
+}
+
+.sign-up__btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.sign-up__btn:hover {
+    color: wheat;
+    text-decoration: underline;
+    opacity: 0.5;
+}
+
+/* DISPLAY: NONE */
+.sign-up-form {
+    display: none;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.label_signup-username {
+    color: wheat;
+    line-height: 35px;
+    font-size: 15px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin-left: 33px
+}
+
+.label-signup-password {
+    color: wheat;
+    line-height: 35px;
+    font-size: 15px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin-left: 33px
+}
+
+.label-signup-email {
+    color: wheat;
+    line-height: 35px;
+    font-size: 15px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin-left: 33px
+}
+
+.signup__input {
+    width: 315px;
+    height: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    margin-left: 33px;
+
+}
+
+.signup__input-password {
+    width: 315px;
+    height: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    margin-left: 33px;
+}
+
+.signup__input-email {
+    width: 315px;
+    height: 30px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    margin-left: 33px;
+}
+
+.sign__up__button {
+    border: 2px solid blue;
+    margin-top: 20px;
+    background-color: rgb(50, 50, 228);
+    border-radius: 8px;
+    width: 315px;
+    height: 30px;
+    margin-left: 33px;
+}
+
+.sign__up__button:hover {
+    background-color: gold;
+    opacity: 0.5;
+
+}
+
+/* FORGOT PASSWORD MODAL */
+
+.forgot__form {
+    display: none;
+    flex-direction: column;
+    align-content: center;
+    /* justify-content: space-around; */
+    align-items: center;
+    background-color: white;
+    border: 1px solid black;
+    width: 385px;
+    height: 556px;
+}
+
+.form_password {
+    cursor: pointer;
+    background-color: wheat;
+    color: black;
+    font-weight: 600;
+    border-radius: 8px;
+
+
+}
+
+.form_password:hover {
+    opacity: 0.5;
+    color: white;
+    background-color: cadetblue;
+    border: 1px solid white;
+    border-radius: 8px;
+}
+
+.lock__image {
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 135px;
+}
+
+.forgot__password {
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: 500;
+    line-height: 35px;
+    margin-top: 35px;
+    margin-left: 65px;
+
+}
+
+.password__reset {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.forgot__label {
+    margin-left: 43px;
+}
+
+
+
+.email__image {
+    width: 25px;
+    background-color: white;
+    height: 43px;
+    margin-bottom: -15px;
+}
+
+
+.forgot__input-email {
+    width: 254px;
+    height: 30px;
+    margin-top: 45px;
+}
+
+.reset__button {
+    background-color: blue;
+    color: white;
+    width: 285px;
+    height: 40px;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-left: 45px;
+}
